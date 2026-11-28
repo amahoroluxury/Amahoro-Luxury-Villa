@@ -255,7 +255,7 @@ export default function BookingForm() {
             </div>
           ) : (
             <div className={styles.initialPrice}>
-              <p>Stays are <strong>$200 / night</strong></p>
+              <p>Stays start at <strong>$255 / night</strong></p>
               <p className={styles.priceSubtext}>Select dates to see total price and availability</p>
             </div>
           )}

@@ -11,7 +11,7 @@ const MapPreview = () => {
             <h2 className={styles.title}>Peaceful Kibagabaga, Kigali</h2>
             <p className={styles.text}>
               Perched on the hills with panoramic valley views.
-              Just 15 minutes from the city center. <strong>Luxury stays from $200 / night.</strong>
+              Just 15 minutes from the city center. <strong>Luxury stays starting at $255 / night.</strong>
             </p>
             <a
               href="https://maps.google.com/?q=-1.931113,30.124857"

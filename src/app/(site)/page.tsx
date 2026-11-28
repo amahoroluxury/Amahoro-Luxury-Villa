@@ -45,15 +45,13 @@ export default function Home() {
       />
 
       <section className={styles.hero}>
-        <video
-          autoPlay
-          muted
-          loop
-          playsInline
-          preload="auto"
-          poster="/images/site/home-hero.webp"
-          className={styles.videoBackground}
-          src="/Amahoroluxury-video.mp4"
+        <Image
+          src="/images/site/home-hero-evening-pool.webp"
+          alt="Amahoro Luxury Villa pool and fire pit lounge at dusk"
+          fill
+          priority
+          sizes="100vw"
+          className={styles.heroImage}
         />
         <div className={styles.heroOverlay}></div>
         <div className="container">
@@ -68,7 +66,8 @@ export default function Home() {
 
             <div className={styles.heroActions}>
               <div className={styles.priceCallout}>
-                <span className={styles.price}>$200</span>
+                <span className={styles.perNight}>Starting at</span>
+                <span className={styles.price}>$255</span>
                 <span className={styles.perNight}>/ night</span>
               </div>
               <Link href="/book" className={styles.primaryBtn}>Book Your Stay</Link>
@@ -109,7 +108,7 @@ export default function Home() {
         <div className="container">
           <div className={styles.ctaCard}>
             <h2>Ready to experience Amahoro Luxury Villa?</h2>
-            <p>Book your stay <strong>$200 / night</strong> in Kigali&apos;s most peaceful luxury retreat.</p>
+            <p>Book your stay <strong>starting at $255 / night</strong> in Kigali&apos;s most peaceful luxury retreat.</p>
             <Link href="/book" className={styles.primaryBtn}>Check Availability</Link>
           </div>
         </div>

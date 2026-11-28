@@ -1,3 +1,13 @@
+.section {
+  padding: 1rem 0 5rem;
+}
+
+@media (min-width: 768px) {
+  .section {
+    padding: 2rem 0 8rem;
+  }
+}
+
 .header {
   text-align: center;
   margin-bottom: 3rem;
@@ -79,6 +89,23 @@
 
 .footer {
   text-align: center;
+}
+
+.viewAll {
+  display: inline-block;
+  padding: 1rem 2.25rem;
+  border: 1px solid var(--primary);
+  color: var(--primary);
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  transition: var(--transition-fast);
+}
+
+.viewAll:hover {
+  background: var(--primary);
+  color: #fff;
 }
 
 @media (min-width: 1024px) {

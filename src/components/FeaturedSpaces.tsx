@@ -43,7 +43,7 @@ const spaces = [
 
 const FeaturedSpaces = () => {
   return (
-    <section className="section-padding">
+    <section className={styles.section}>
       <div className="container">
         <div className={styles.header}>
           <span className={styles.label}>Explore the Villa</span>
@@ -72,7 +72,7 @@ const FeaturedSpaces = () => {
         </div>
 
         <div className={styles.footer}>
-          <Link href="/gallery" className="btn btn-secondary">
+          <Link href="/gallery" className={styles.viewAll}>
             View All Spaces
           </Link>
         </div>

@@ -5,7 +5,8 @@
 .title {
   text-align: center;
   margin-bottom: 2rem;
-  font-family: var(--font-heading, sans-serif);
+  font-family: var(--font-serif);
+  font-weight: 300;
   color: #333;
   font-size: 1.75rem;
 }
@@ -17,6 +18,7 @@
 }
 
 .handle {
+  font-family: var(--font-sans);
   display: block;
   font-size: 1rem;
   color: #666;
